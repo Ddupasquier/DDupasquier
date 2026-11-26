@@ -1,115 +1,29 @@
-<h1 align="center">Hey, I'm Dylan 👋</h1>
+# Hey, I'm Dylan
 
-<p align="center">
-  <strong>Full-stack developer · Product builder · Occasional toolmaker</strong>
-</p>
+I'm an independent full-stack developer in Portland, Oregon. I build web apps and developer tools, and I’m getting ModernCraft, my residential repair and remodeling business, off the ground.
 
-<p align="center">
-  I build software because I genuinely enjoy building software.
-</p>
+## What I'm building
 
----
+### Rehearsal
 
-### About me
+I built Rehearsal after running into a problem with BlendCalc: a migration can pass on an empty database and still fail on the rows people actually have. Rehearsal lets you try PostgreSQL and Supabase migrations against a reviewed, sanitized baseline in a disposable local environment, then run your app’s own checks before deploying.
 
-I'm a full-stack developer based in Portland, Oregon, with a strong preference for taking ideas all the way from **"wouldn't it be cool if..."** to working software.
+The CLI is published on npm as `@rehearsal-db/core` under the MIT license. There’s also a free VS Code Starter preview.
 
-Most of my current work lives around **TypeScript, SvelteKit, Node.js, PostgreSQL, Supabase, and Docker**, but I'm much more interested in solving the problem well than being loyal to a particular stack.
+[Docs and quickstart](https://ddupasquier.github.io/rehearsal-db/) · [Source](https://github.com/Ddupasquier/rehearsal-db)
 
-I tend to work across the entire application:
+### BlendCalc
 
-- Product and UI/UX
-- Frontend architecture
-- APIs and backend services
-- Database design and migrations
-- Authentication and security
-- Testing and automation
-- CI/CD and deployment
-- Developer tooling
+BlendCalc is an early-stage web app for understanding the nutrition in food you actually make. Add ingredients and amounts, see what each one contributes, compare the recipe with your nutrition goals, and save it to use again.
 
-Increasingly, I'm also interested in identifying infrastructure and tooling that shouldn't be trapped inside a single application — and turning those pieces into reusable packages.
+[App](https://www.blendcalc.food/) · [Source](https://github.com/Ddupasquier/blendCalc)
 
-### What I'm building
+## How I work
 
-#### 🥤 BlendCalc
+I like working across the whole app, from the interface down to the database. Lately that’s meant TypeScript, SvelteKit, Node.js, and PostgreSQL. I’ve also built production software with Angular, React, and .NET.
 
-A mobile-first web application for building and analyzing blended drinks.
+I like software that’s easy to use and gives you a safe place to find out what breaks.
 
-BlendCalc combines nutrition data, product lookup, ingredient management, image/text processing, and recipe tooling into something designed to make nutritional information useful rather than just display it.
+## Elsewhere
 
-Built primarily with **SvelteKit, TypeScript, Supabase/PostgreSQL, and SCSS**.
-
-#### 🧪 Rehearsal
-
-Developer tooling for making database changes considerably less terrifying.
-
-Rehearsal grew out of infrastructure I built while developing BlendCalc. It creates an isolated environment where migrations and database changes can be tested against a sanitized, reproducible representation of a real database before those changes get anywhere near production.
-
-The goal is to turn that architecture into a reusable npm package rather than leave it buried inside one application.
-
-> If infrastructure can fail safely before production, it probably should.
-
-### How I like to build
-
-I like systems that are:
-
-**Simple where they can be.  
-Strict where they need to be.  
-Automated where humans are likely to screw them up.**
-
-I'm particularly interested in good developer experience, reducing unnecessary complexity, strong environment isolation, reliable testing, and tooling that makes the safe path the easy path.
-
-### Current toolbox
-
-**Primary**
-
-`TypeScript` · `JavaScript` · `SvelteKit` · `Node.js` · `PostgreSQL` · `Supabase` · `SCSS` · `Docker`
-
-**Also worked extensively with**
-
-`Angular` · `React` · `C#` · `ASP.NET Core` · `EF Core` · `SQL Server`
-
-**Tooling**
-
-`Git` · `GitHub Actions` · `npm` · `VS Code` · `Postman` · `Linux/macOS`
-
----
-
-### Elsewhere
-
-🌐 **Website:** [dupasquier.dev](https://dupasquier.dev)
-
-💼 **LinkedIn:** [linkedin.com/in/dylan-dupasquier](https://www.linkedin.com/in/dylan-dupasquier)
-
-I'm open to interesting freelance work, collaboration, and software opportunities.
-
----
-
-### GitHub
-
-<p>
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=ddupasquier&show_icons=true&locale=en&layout=compact"
-    alt="Dylan's most used languages"
-  />
-</p>
-
-<p>
-  <img
-    src="https://komarev.com/ghpvc/?username=ddupasquier&label=Profile%20views&color=0e75b6&style=flat"
-    alt="Profile views"
-  />
-</p>
-
-### Support
-
-If something I've built has been useful to you and you'd like to support the work:
-
-<a href="https://www.buymeacoffee.com/dylandupasquier">
-  <img
-    src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
-    height="50"
-    width="210"
-    alt="Buy me a coffee"
-  />
-</a>
+[Website](https://dupasquier.dev) · [LinkedIn](https://www.linkedin.com/in/dylan-dupasquier) · [Support my work](https://www.buymeacoffee.com/dylandupasquier)
