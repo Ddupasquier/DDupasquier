@@ -1,28 +1,38 @@
-# Hey, I'm Dylan
+<h1 align="center">Hey, I'm Dylan</h1>
+<p align="center"><strong>Independent full-stack developer · Portland, Oregon</strong></p>
 
-I'm an independent full-stack developer in Portland, Oregon. I build web apps and developer tools, and I’m getting ModernCraft, my residential repair and remodeling business, off the ground.
+I build web apps and developer tools. Away from the keyboard, I’m getting **ModernCraft**, my residential repair and remodeling business, off the ground.
+
+---
 
 ## What I'm building
 
-### Rehearsal
+### 🧪 Rehearsal
 
-I built Rehearsal after running into a problem with BlendCalc: a migration can pass on an empty database and still fail on the rows people actually have. Rehearsal lets you try PostgreSQL and Supabase migrations against a reviewed, sanitized baseline in a disposable local environment, then run your app’s own checks before deploying.
+**Find out what breaks before you deploy.**
 
-The CLI is published on npm as `@rehearsal-db/core` under the MIT license. There’s also a free VS Code Starter preview.
+I built Rehearsal after a lesson from BlendCalc: a migration can pass on an empty database and still fail on the rows people actually have. Rehearsal lets you try PostgreSQL and Supabase migrations against a reviewed, sanitized baseline in a disposable local environment, then run your app’s own checks.
 
-[Docs and quickstart](https://ddupasquier.github.io/rehearsal-db/) · [Source](https://github.com/Ddupasquier/rehearsal-db)
+The CLI is on npm as `@rehearsal-db/core` (MIT). There’s also a free VS Code Starter preview.
 
-### BlendCalc
+[**Docs & quickstart**](https://ddupasquier.github.io/rehearsal-db/) · [Source](https://github.com/Ddupasquier/rehearsal-db)
 
-BlendCalc is an early-stage web app for understanding the nutrition in food you actually make. Add ingredients and amounts, see what each one contributes, compare the recipe with your nutrition goals, and save it to use again.
+### 🍳 BlendCalc
 
-[App](https://www.blendcalc.food/) · [Source](https://github.com/Ddupasquier/blendCalc)
+**Figure out what’s in the food you actually make.**
+
+BlendCalc is an early-stage recipe nutrition app. Add your ingredients and amounts, see what each one contributes, compare the recipe with your nutrition goals, and save it for next time.
+
+[**Try BlendCalc**](https://www.blendcalc.food/) · [Source](https://github.com/Ddupasquier/blendCalc)
+
+---
 
 ## How I work
 
-I like working across the whole app, from the interface down to the database. Lately that’s meant TypeScript, SvelteKit, Node.js, and PostgreSQL. I’ve also built production software with Angular, React, and .NET.
+I like working across the whole app, from the interface down to the database. I want the end result to be easy to use, with a safe place to find out what breaks.
 
-I like software that’s easy to use and gives you a safe place to find out what breaks.
+**Lately:** `TypeScript` · `SvelteKit` · `Node.js` · `PostgreSQL`  
+**Past production work:** `Angular` · `React` · `.NET`
 
 ## Elsewhere
 
