@@ -1,7 +1,20 @@
 <h1 align="center">Hey, I'm Dylan</h1>
-<p align="center"><strong>Independent full-stack developer · Portland, Oregon</strong></p>
+<p align="center"><strong>Carpenter · Freelance full-stack developer · Portland, Oregon</strong></p>
 
-I build web apps and developer tools. Away from the keyboard, I’m getting **ModernCraft**, my residential repair and remodeling business, off the ground.
+## Work with me
+
+### 🪚 Carpentry & remodeling
+
+I’m building **ModernCraft**, my residential repair and remodeling business in Portland. My hands-on work includes cabinetry, finish carpentry and trim, framing, drywall repairs, tile, and flooring.
+
+### 💻 Freelance software development
+
+I build websites and web apps, and I help improve existing ones. I can take a project from interface design through APIs, authentication, and database design, or jump in for a specific feature, integration, or workflow that needs automating.
+
+**Lately:** `TypeScript` · `SvelteKit` · `Node.js` · `PostgreSQL`  
+**Past production work:** `Angular` · `React` · `.NET`
+
+Have a project in mind? [Get in touch on LinkedIn](https://www.linkedin.com/in/dylan-dupasquier).
 
 ---
 
@@ -26,13 +39,6 @@ BlendCalc is an early-stage recipe nutrition app. Add your ingredients and amoun
 [**Try BlendCalc**](https://www.blendcalc.food/) · [Source](https://github.com/Ddupasquier/blendCalc)
 
 ---
-
-## How I work
-
-I like working across the whole app, from the interface down to the database. I want the end result to be easy to use, with a safe place to find out what breaks.
-
-**Lately:** `TypeScript` · `SvelteKit` · `Node.js` · `PostgreSQL`  
-**Past production work:** `Angular` · `React` · `.NET`
 
 ## Elsewhere
 
