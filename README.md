@@ -1,20 +1,21 @@
 <h1 align="center">Hey, I'm Dylan</h1>
-<p align="center"><strong>Carpenter · Freelance full-stack developer · Portland, Oregon</strong></p>
+<p align="center"><strong>Freelance full-stack developer · Carpenter · Portland, Oregon</strong></p>
 
-## Work with me
+## 💻 Hire me for your next software project
 
-### 🪚 Carpentry & remodeling
+Need a website customers can actually use, a feature shipped in an app you already run, or a manual process off your plate? That’s the kind of work I take on.
 
-I’m building **ModernCraft**, my residential repair and remodeling business in Portland. My hands-on work includes cabinetry, finish carpentry and trim, framing, drywall repairs, tile, and flooring.
+- **Websites:** Build or redesign a site that works on phones and makes it easy for customers to reach you.
+- **Web apps:** Build an app from scratch or add what’s missing, from the interface to sign-in, APIs, and the database.
+- **Integrations & automation:** Connect the tools you already use and cut out the repetitive work between them.
 
-### 💻 Freelance software development
+I built **BlendCalc** to make recipe nutrition easier to understand and **Rehearsal** to catch database migration problems before deployment. You can try both below.
 
-I build websites and web apps, and I help improve existing ones. I can take a project from interface design through APIs, authentication, and database design, or jump in for a specific feature, integration, or workflow that needs automating.
+**[DM me on Instagram](https://www.instagram.com/dylandupasquier/)** with what you’re trying to build or fix. A few sentences is plenty.
 
-**Lately:** `TypeScript` · `SvelteKit` · `Node.js` · `PostgreSQL`  
-**Past production work:** `Angular` · `React` · `.NET`
+## 🪚 Carpentry & remodeling
 
-Have a project in mind? [Send me a message on Instagram](https://www.instagram.com/dylandupasquier/).
+Carpentry is my other trade. My residential work has ranged from cabinetry and finish trim to framing, drywall repairs, tile, and flooring. I’m getting **ModernCraft**, my Portland remodeling business, off the ground.
 
 ---
 
