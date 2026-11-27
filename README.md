@@ -14,7 +14,7 @@ I build websites and web apps, and I help improve existing ones. I can take a pr
 **Lately:** `TypeScript` · `SvelteKit` · `Node.js` · `PostgreSQL`  
 **Past production work:** `Angular` · `React` · `.NET`
 
-Have a project in mind? [Get in touch on LinkedIn](https://www.linkedin.com/in/dylan-dupasquier).
+Have a project in mind? [Send me a message on Instagram](https://www.instagram.com/dylandupasquier/).
 
 ---
 
@@ -42,4 +42,4 @@ BlendCalc is an early-stage recipe nutrition app. Add your ingredients and amoun
 
 ## Elsewhere
 
-[Website](https://dupasquier.dev) · [LinkedIn](https://www.linkedin.com/in/dylan-dupasquier) · [Support my work](https://www.buymeacoffee.com/dylandupasquier)
+[Website](https://dupasquier.dev) · [Instagram](https://www.instagram.com/dylandupasquier/) · [Support my work](https://www.buymeacoffee.com/dylandupasquier)
