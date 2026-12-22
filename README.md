@@ -5,7 +5,7 @@
 
 Need a website customers can actually use, a feature shipped in an app you already run, or a manual process off your plate? That’s the kind of work I take on.
 
-- **Websites:** Build or redesign a site that works on phones and makes it easy for customers to reach you.
+- **Websites:** Build or redesign a site that works on phones and makes it easy for customers to reach you. [See sample websites](https://websites.moderncraft.build).
 - **Web apps:** Build an app from scratch or add what’s missing, from the interface to sign-in, APIs, and the database.
 - **Integrations & automation:** Connect the tools you already use and cut out the repetitive work between them.
 
